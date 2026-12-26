@@ -1,0 +1,48 @@
+{
+ "catalog": {
+  "url": "https://data.medicaid.gov/data.json",
+  "sha256": "f295d79c87d9d06d0334edab908bb49ca4a0fd4a705a0a929c76e4cebc89a73e",
+  "retrieved_utc": "2026-12-26T19:46:27Z",
+  "license_label": "https://www.usa.gov/publicdomain/label/1.0/",
+  "publisher": "Centers for Medicare & Medicaid Services, data.medicaid.gov"
+ },
+ "frozen_utc": "2026-12-26T19:52:05Z",
+ "landing": [
+  "https://data.medicaid.gov/dataset/f38d0706-1239-442c-a3cc-40ef1b686ac0",
+  "https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704"
+ ],
+ "methodology": "https://www.medicaid.gov/medicaid/nadac",
+ "national_total_faq": "https://www.medicaid.gov/faq/2020-04-09/91811",
+ "parse": "read_csv(all_varchar=true, header=true, delim=',', quote='\"', escape='\"', strict_mode=true) + force_not_null on every source column (blanks load as '')",
+ "files": {
+  "nadac_2025": {
+   "title": "NADAC (National Average Drug Acquisition Cost) 2025",
+   "edition": "final 2025 weekly file (as published 2025-12-31 edition)",
+   "dataset_uuid": "f38d0706-1239-442c-a3cc-40ef1b686ac0",
+   "url": "https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-31-2025.csv",
+   "bytes": 139475442,
+   "sha256": "317c0387d2005b18ade760029bf61b3ff5a3aab74ef96e322d319432c410ed80",
+   "last_modified": "Tue, 30 Dec 2025 15:17:04 GMT",
+   "etag": "\"16b8b59e6a13a9c588b841fbb8f30e30:1767107824.693961\"",
+   "retrieved_utc": "2026-12-26T19:47:08Z",
+   "catalog_modified": "2025-12-30T15:25:00Z",
+   "license": "https://www.usa.gov/publicdomain/label/1.0/",
+   "rows": 1608416
+  },
+  "nadac_2026": {
+   "title": "NADAC (National Average Drug Acquisition Cost) 2026",
+   "edition": "latest available 2026 weekly file (as published 12-23-2026 edition; partial year)",
+   "dataset_uuid": "fbb83258-11c7-47f5-8b18-5f8e79f7e704",
+   "url": "https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-23-2026.csv",
+   "bytes": 133485403,
+   "sha256": "64aeddf6bacf658003a6ee7de71bcc340da07482b6987ed949159070c0b05101",
+   "last_modified": "Mon, 21 Dec 2026 17:21:08 GMT",
+   "etag": "\"e748f6744f0cc9999eae8bcfcad9786d:1797873668.262222\"",
+   "retrieved_utc": "2026-12-26T19:47:14Z",
+   "catalog_modified": "2026-12-21T18:07:00Z",
+   "license": "https://www.usa.gov/publicdomain/label/1.0/",
+   "rows": 1539703
+  }
+ },
+ "raw_retained": "gzipped exact copies (deterministic gzip, roundtrip-verified to the pinned sha256) under sources/ in the build repo and in the HF release repo"
+}

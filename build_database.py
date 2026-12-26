@@ -402,8 +402,7 @@ def main() -> None:
                           + " rows, preserved and flagged; exclude them from contemporaneous "
                           "price examples).",
                           gaps_note +
-                          f"The 2026 table is the latest available weekly file "
-                          f"({y2026['edition']}) and is a PARTIAL year: "
+                          f"The 2026 table is the {y2026['edition']} and is a PARTIAL year: "
                           f"{y2026['controls']['as_of_dates']} observed weekly as-of dates, "
                           f"{y2026['controls']['as_of_min']}..{y2026['controls']['as_of_max']}. "
                           "NADAC is a weekly national acquisition-cost BENCHMARK based on "
@@ -428,7 +427,12 @@ def main() -> None:
     ck.exit_if_failed()
     con.close()
 
+    # provenance fields at the TOP level (datapond-build 0.1.9: the publish
+    # gate requires receipt.git_commit == the committed tree being published);
+    # the receipt is written to the scratch workdir, never into the repo, so
+    # the publishing tree stays clean; publication copies it into evidence/.
     receipt = {
+        **detect_build_provenance("python build_database.py"),
         "plan_frozen_utc": plan["frozen_utc"],
         "db": DB_NAME,
         "db_bytes": db_path.stat().st_size,
@@ -436,11 +440,9 @@ def main() -> None:
         "tables": receipts,
         "views": views,
         "gzip_sources": gzips,
-        "build": detect_build_provenance("python build_database.py"),
         "duckdb": duckdb.__version__,
     }
-    (REPO / "evidence").mkdir(exist_ok=True)
-    (REPO / "evidence" / "build-receipt.json").write_text(json.dumps(receipt, indent=1) + "\n")
+    (args.workdir / "build-receipt.json").write_text(json.dumps(receipt, indent=1) + "\n")
     log(f"DONE db={db_path} bytes={receipt['db_bytes']} sha256={receipt['db_sha256']}")
 
 
