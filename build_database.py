@@ -342,10 +342,9 @@ def main() -> None:
     con.execute(f"CREATE OR REPLACE VIEW nadac AS {union}")
     con.execute("""
         CREATE OR REPLACE VIEW nadac_rate_periods AS
-        SELECT source_edition, source_dataset_id, NDC, "NDC Description" AS ndc_description,
+        SELECT source_edition, source_dataset_id, NDC,
                "Pricing Unit" AS pricing_unit, effective_date, nadac_per_unit,
-               "Classification for Rate Setting" AS classification_for_rate_setting,
-               OTC AS otc, min(as_of_date) AS first_observed_as_of,
+               min(as_of_date) AS first_observed_as_of,
                max(as_of_date) AS last_observed_as_of, count(*) AS weeks_observed
         FROM nadac
         GROUP BY ALL""")
