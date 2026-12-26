@@ -1,0 +1,485 @@
+{
+ "frozen_utc": "2026-12-26T19:52:05Z",
+ "catalog": {
+  "url": "https://data.medicaid.gov/data.json",
+  "sha256": "f295d79c87d9d06d0334edab908bb49ca4a0fd4a705a0a929c76e4cebc89a73e",
+  "retrieved_utc": "2026-12-26T19:46:27Z"
+ },
+ "license": "https://www.usa.gov/publicdomain/label/1.0/",
+ "methodology": "https://www.medicaid.gov/medicaid/nadac",
+ "national_total_faq": "https://www.medicaid.gov/faq/2020-04-09/91811",
+ "landing": [
+  "https://data.medicaid.gov/dataset/f38d0706-1239-442c-a3cc-40ef1b686ac0",
+  "https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704"
+ ],
+ "publisher": "Centers for Medicare & Medicaid Services, data.medicaid.gov",
+ "parse": "read_csv(all_varchar=true, header=true, delim=',', quote='\"', escape='\"', strict_mode=true) + force_not_null on every source column (blanks load as '')",
+ "files": [
+  {
+   "table": "nadac_2025",
+   "data_year": "2025",
+   "dataset_uuid": "f38d0706-1239-442c-a3cc-40ef1b686ac0",
+   "title": "NADAC (National Average Drug Acquisition Cost) 2025",
+   "url": "https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-31-2025.csv",
+   "edition": "final 2025 weekly file (as published 2025-12-31 edition)",
+   "catalog_modified": "2025-12-30T15:25:00Z",
+   "file": "nadac-national-average-drug-acquisition-cost-12-31-2025.csv",
+   "bytes": 139475442,
+   "sha256": "317c0387d2005b18ade760029bf61b3ff5a3aab74ef96e322d319432c410ed80",
+   "encoding": "utf-8",
+   "license": "https://www.usa.gov/publicdomain/label/1.0/",
+   "retrieved_utc": "2026-12-26T19:47:08Z",
+   "last_modified": "Tue, 30 Dec 2025 15:17:04 GMT",
+   "etag": "\"16b8b59e6a13a9c588b841fbb8f30e30:1767107824.693961\"",
+   "grain": [
+    "As of Date",
+    "NDC"
+   ],
+   "rows": 1608416,
+   "cols": 12,
+   "header": [
+    "NDC Description",
+    "NDC",
+    "NADAC Per Unit",
+    "Effective Date",
+    "Pricing Unit",
+    "Pharmacy Type Indicator",
+    "OTC",
+    "Explanation Code",
+    "Classification for Rate Setting",
+    "Corresponding Generic Drug NADAC Per Unit",
+    "Corresponding Generic Drug Effective Date",
+    "As of Date"
+   ],
+   "controls": {
+    "observations": 1608416,
+    "distinct_ndcs": 33498,
+    "as_of_dates": 53,
+    "as_of_min": "2025-01-01",
+    "as_of_max": "2025-12-31",
+    "future_effective_rows": 171,
+    "invalid_11digit_ndcs": 0,
+    "duplicate_date_ndc_keys": 0,
+    "mixed_unit_date_ndc_keys": 0,
+    "price_nonconforming_decimal197": 0,
+    "generic_price_blank": 1549190,
+    "generic_effective_blank": 1549190,
+    "generic_price_nonconforming": 0,
+    "generic_effective_unparseable": 0,
+    "rate_periods_distinct": 380825,
+    "rate_periods_with_revised_price": 6
+   },
+   "value_domains": {
+    "pricing_unit": {
+     "EA": 1314098,
+     "GM": 92016,
+     "ML": 202302
+    },
+    "otc": {
+     "N": 1462277,
+     "Y": 146139
+    },
+    "pharmacy_type_indicator": {
+     "C/I": 1608416
+    },
+    "classification_for_rate_setting": {
+     "B": 129843,
+     "B-ANDA": 5034,
+     "B-BIO": 1018,
+     "G": 1472521
+    }
+   },
+   "as_of_dates_list": [
+    "2025-01-01",
+    "2025-01-08",
+    "2025-01-15",
+    "2025-01-22",
+    "2025-01-29",
+    "2025-02-05",
+    "2025-02-12",
+    "2025-02-19",
+    "2025-02-26",
+    "2025-03-05",
+    "2025-03-12",
+    "2025-03-19",
+    "2025-03-26",
+    "2025-04-02",
+    "2025-04-09",
+    "2025-04-16",
+    "2025-04-23",
+    "2025-04-30",
+    "2025-05-07",
+    "2025-05-14",
+    "2025-05-21",
+    "2025-05-28",
+    "2025-06-04",
+    "2025-06-11",
+    "2025-06-18",
+    "2025-06-25",
+    "2025-07-02",
+    "2025-07-09",
+    "2025-07-16",
+    "2025-07-23",
+    "2025-07-30",
+    "2025-08-06",
+    "2025-08-13",
+    "2025-08-20",
+    "2025-08-27",
+    "2025-09-03",
+    "2025-09-10",
+    "2025-09-17",
+    "2025-09-24",
+    "2025-10-01",
+    "2025-10-08",
+    "2025-10-15",
+    "2025-10-22",
+    "2025-10-29",
+    "2025-11-05",
+    "2025-11-12",
+    "2025-11-19",
+    "2025-11-26",
+    "2025-12-03",
+    "2025-12-10",
+    "2025-12-17",
+    "2025-12-24",
+    "2025-12-31"
+   ],
+   "missing_week_gaps": []
+  },
+  {
+   "table": "nadac_2026",
+   "data_year": "2026",
+   "dataset_uuid": "fbb83258-11c7-47f5-8b18-5f8e79f7e704",
+   "title": "NADAC (National Average Drug Acquisition Cost) 2026",
+   "url": "https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-23-2026.csv",
+   "edition": "latest available 2026 weekly file (as published 12-23-2026 edition; partial year)",
+   "catalog_modified": "2026-12-21T18:07:00Z",
+   "file": "nadac-national-average-drug-acquisition-cost-12-23-2026.csv",
+   "bytes": 133485403,
+   "sha256": "64aeddf6bacf658003a6ee7de71bcc340da07482b6987ed949159070c0b05101",
+   "encoding": "utf-8",
+   "license": "https://www.usa.gov/publicdomain/label/1.0/",
+   "retrieved_utc": "2026-12-26T19:47:14Z",
+   "last_modified": "Mon, 21 Dec 2026 17:21:08 GMT",
+   "etag": "\"e748f6744f0cc9999eae8bcfcad9786d:1797873668.262222\"",
+   "grain": [
+    "As of Date",
+    "NDC"
+   ],
+   "rows": 1539703,
+   "cols": 12,
+   "header": [
+    "NDC Description",
+    "NDC",
+    "NADAC Per Unit",
+    "Effective Date",
+    "Pricing Unit",
+    "Pharmacy Type Indicator",
+    "OTC",
+    "Explanation Code",
+    "Classification for Rate Setting",
+    "Corresponding Generic Drug NADAC Per Unit",
+    "Corresponding Generic Drug Effective Date",
+    "As of Date"
+   ],
+   "controls": {
+    "observations": 1539703,
+    "distinct_ndcs": 33526,
+    "as_of_dates": 51,
+    "as_of_min": "2026-01-07",
+    "as_of_max": "2026-12-23",
+    "future_effective_rows": 36,
+    "invalid_11digit_ndcs": 0,
+    "duplicate_date_ndc_keys": 0,
+    "mixed_unit_date_ndc_keys": 0,
+    "price_nonconforming_decimal197": 0,
+    "generic_price_blank": 1487370,
+    "generic_effective_blank": 1487370,
+    "generic_price_nonconforming": 0,
+    "generic_effective_unparseable": 0,
+    "rate_periods_distinct": 380585,
+    "rate_periods_with_revised_price": 1
+   },
+   "value_domains": {
+    "pricing_unit": {
+     "EA": 1260065,
+     "GM": 84709,
+     "ML": 194929
+    },
+    "otc": {
+     "N": 1405105,
+     "Y": 134598
+    },
+    "pharmacy_type_indicator": {
+     "C/I": 1539703
+    },
+    "classification_for_rate_setting": {
+     "B": 116419,
+     "B-ANDA": 4658,
+     "B-BIO": 1560,
+     "G": 1417066
+    }
+   },
+   "as_of_dates_list": [
+    "2026-01-07",
+    "2026-01-14",
+    "2026-01-21",
+    "2026-01-28",
+    "2026-02-04",
+    "2026-02-11",
+    "2026-02-18",
+    "2026-02-25",
+    "2026-03-04",
+    "2026-03-11",
+    "2026-03-18",
+    "2026-03-25",
+    "2026-04-01",
+    "2026-04-08",
+    "2026-04-15",
+    "2026-04-22",
+    "2026-04-29",
+    "2026-05-06",
+    "2026-05-13",
+    "2026-05-20",
+    "2026-05-27",
+    "2026-06-03",
+    "2026-06-10",
+    "2026-06-17",
+    "2026-06-24",
+    "2026-07-01",
+    "2026-07-08",
+    "2026-07-15",
+    "2026-07-22",
+    "2026-07-29",
+    "2026-08-05",
+    "2026-08-12",
+    "2026-08-19",
+    "2026-08-26",
+    "2026-09-02",
+    "2026-09-09",
+    "2026-09-16",
+    "2026-09-23",
+    "2026-09-30",
+    "2026-10-07",
+    "2026-10-14",
+    "2026-10-21",
+    "2026-10-28",
+    "2026-11-04",
+    "2026-11-11",
+    "2026-11-18",
+    "2026-11-25",
+    "2026-12-02",
+    "2026-12-09",
+    "2026-12-16",
+    "2026-12-23"
+   ],
+   "missing_week_gaps": []
+  }
+ ],
+ "total_rows": 3148119,
+ "catalog_entries": [
+  {
+   "@type": "Dataset",
+   "title": "NADAC (National Average Drug Acquisition Cost) 2025",
+   "identifier": "f38d0706-1239-442c-a3cc-40ef1b686ac0",
+   "description": "National Average Drug Acquisition Cost (NADAC) weekly reference data for the calendar year.",
+   "accessLevel": "public",
+   "modified": "2025-12-30T15:25:00Z",
+   "license": "https://www.usa.gov/publicdomain/label/1.0/",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Office of Communications (OC)",
+    "subOrganizationOf": [
+     {
+      "@type": "Organization",
+      "name": "Centers for Medicare & Medicaid Services (CMS)"
+     }
+    ]
+   },
+   "contactPoint": {
+    "fn": "Medicaid.gov",
+    "hasEmail": "mailto:Medicaid.gov@cms.hhs.gov"
+   },
+   "theme": [
+    "Drug Pricing and Payment"
+   ],
+   "keyword": [
+    "National Average Drug Acquisition Cost (NADAC)"
+   ],
+   "distribution": [
+    {
+     "@type": "Distribution",
+     "format": "csv",
+     "downloadURL": "https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-31-2025.csv",
+     "describedBy": {
+      "@type": "Distribution",
+      "accessURL": "https://data.medicaid.gov/api/1/metastore/schemas/data-dictionary/items/de58d5ec-4515-494e-ae3f-620200f72989",
+      "mediaType": "application/vnd.tableschema+json"
+     },
+     "license": "https://www.usa.gov/publicdomain/label/1.0/"
+    }
+   ],
+   "bureauCode": [
+    "009:00"
+   ],
+   "programCode": [
+    "009:000"
+   ],
+   "accessRights": "public"
+  },
+  {
+   "@type": "Dataset",
+   "title": "State Drug Utilization Data 2025",
+   "identifier": "158a1baa-5506-400a-8ec3-97756f0b0536",
+   "description": "Drug utilization data are reported by states for covered outpatient drugs that are paid for by state Medicaid agencies since the start of the Medicaid Drug Rebate Program. The data includes state, drug name, National Drug Code, number of prescriptions and dollars reimbursed. Data descriptions are available on Medicaid.gov: https://www.medicaid.gov/medicaid/prescription-drugs/state-drug-utilization-data/state-drug-utilization-data-faq",
+   "accessLevel": "public",
+   "issued": "2025-12-09T14:54:28Z",
+   "modified": "2026-11-24T16:28:32Z",
+   "license": "https://www.usa.gov/publicdomain/label/1.0/",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Office of Communications (OC)",
+    "subOrganizationOf": [
+     {
+      "@type": "Organization",
+      "name": "Centers for Medicare & Medicaid Services (CMS)"
+     }
+    ]
+   },
+   "contactPoint": {
+    "fn": "Medicaid.gov",
+    "hasEmail": "mailto:Medicaid.gov@cms.hhs.gov"
+   },
+   "theme": [
+    "State Drug Utilization"
+   ],
+   "keyword": [
+    "Pharmacy",
+    "Medicaid Reimbursements",
+    "Drug Utilization"
+   ],
+   "distribution": [
+    {
+     "@type": "Distribution",
+     "format": "csv",
+     "downloadURL": "https://download.medicaid.gov/data/sdud2025_updated11242026.csv",
+     "describedBy": {
+      "@type": "Distribution",
+      "accessURL": "https://data.medicaid.gov/api/1/metastore/schemas/data-dictionary/items/6eb01b59-271e-4a58-b9b8-2d17e2cbd34b",
+      "mediaType": "application/vnd.tableschema+json"
+     },
+     "license": "https://www.usa.gov/publicdomain/label/1.0/"
+    }
+   ],
+   "bureauCode": [
+    "009:38"
+   ],
+   "programCode": [
+    "009:076"
+   ],
+   "accessRights": "public"
+  },
+  {
+   "@type": "Dataset",
+   "title": "NADAC (National Average Drug Acquisition Cost) 2026",
+   "identifier": "fbb83258-11c7-47f5-8b18-5f8e79f7e704",
+   "description": "National Average Drug Acquisition Cost (NADAC) weekly reference data for the calendar year.",
+   "accessLevel": "public",
+   "modified": "2026-12-21T18:07:00Z",
+   "license": "https://www.usa.gov/publicdomain/label/1.0/",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Office of Communications (OC)",
+    "subOrganizationOf": [
+     {
+      "@type": "Organization",
+      "name": "Centers for Medicare & Medicaid Services (CMS)"
+     }
+    ]
+   },
+   "contactPoint": {
+    "fn": "Medicaid.gov",
+    "hasEmail": "mailto:Medicaid.gov@cms.hhs.gov"
+   },
+   "theme": [
+    "Drug Pricing and Payment"
+   ],
+   "keyword": [
+    "National Average Drug Acquisition Cost (NADAC)"
+   ],
+   "distribution": [
+    {
+     "@type": "Distribution",
+     "format": "csv",
+     "downloadURL": "https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-23-2026.csv",
+     "describedBy": {
+      "@type": "Distribution",
+      "accessURL": "https://data.medicaid.gov/api/1/metastore/schemas/data-dictionary/items/de58d5ec-4515-494e-ae3f-620200f72989",
+      "mediaType": "application/vnd.tableschema+json"
+     },
+     "license": "https://www.usa.gov/publicdomain/label/1.0/"
+    }
+   ],
+   "bureauCode": [
+    "009:38"
+   ],
+   "programCode": [
+    "009:076"
+   ],
+   "accessRights": "public"
+  },
+  {
+   "@type": "Dataset",
+   "title": "State Drug Utilization Data 2026",
+   "identifier": "2957a7f9-9a15-453e-9afd-3bbdcbac8fd3",
+   "description": "Drug utilization data are reported by states for covered outpatient drugs that are paid for by state Medicaid agencies since the start of the Medicaid Drug Rebate Program. The data includes state, drug name, National Drug Code, number of prescriptions and dollars reimbursed. Data descriptions are available on Medicaid.gov: https://www.medicaid.gov/medicaid/prescription-drugs/state-drug-utilization-data/state-drug-utilization-data-faq/index.html",
+   "accessLevel": "public",
+   "accrualPeriodicity": "R/P10Y",
+   "issued": "2026-07-10T21:07:58Z",
+   "modified": "2026-11-24T18:57:05Z",
+   "license": "https://www.usa.gov/publicdomain/label/1.0/",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Office of Communications (OC)",
+    "subOrganizationOf": [
+     {
+      "@type": "Organization",
+      "name": "Centers for Medicare & Medicaid Services (CMS)"
+     }
+    ]
+   },
+   "contactPoint": {
+    "fn": "medicaid.gov",
+    "hasEmail": "mailto:Medicaid.gov@cms.hhs.gov"
+   },
+   "theme": [
+    "State Drug Utilization"
+   ],
+   "keyword": [
+    "Pharmacy",
+    "Medicaid Reimbursements",
+    "Drug Utilization"
+   ],
+   "distribution": [
+    {
+     "@type": "Distribution",
+     "format": "csv",
+     "downloadURL": "https://download.medicaid.gov/data/sdud2026_updated11242026.csv",
+     "describedBy": {
+      "@type": "Distribution",
+      "accessURL": "https://data.medicaid.gov/api/1/metastore/schemas/data-dictionary/items/6eb01b59-271e-4a58-b9b8-2d17e2cbd34b",
+      "mediaType": "application/vnd.tableschema+json"
+     },
+     "license": "https://www.usa.gov/publicdomain/label/1.0/"
+    }
+   ],
+   "bureauCode": [
+    "009:38"
+   ],
+   "programCode": [
+    "009:076"
+   ],
+   "accessRights": "public"
+  }
+ ]
+}

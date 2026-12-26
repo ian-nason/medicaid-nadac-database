@@ -1,0 +1,33 @@
+{
+ "dataset_id": "medicaid-nadac",
+ "sources": [
+  {
+   "name": "data.medicaid.gov catalog",
+   "kind": "page",
+   "url": "https://data.medicaid.gov/data.json",
+   "note": "watch for a new NADAC weekly dataset entry (per-year dataset, weekly distribution swaps) and for retroactive corrections to prior-year files"
+  },
+  {
+   "name": "NADAC (National Average Drug Acquisition Cost) 2025",
+   "kind": "file",
+   "url": "https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-31-2025.csv",
+   "pinned": {
+    "etag": "\"16b8b59e6a13a9c588b841fbb8f30e30:1767107824.693961\"",
+    "size": 139475442,
+    "last_modified": "Tue, 30 Dec 2025 15:17:04 GMT",
+    "sha256": "317c0387d2005b18ade760029bf61b3ff5a3aab74ef96e322d319432c410ed80"
+   }
+  },
+  {
+   "name": "NADAC (National Average Drug Acquisition Cost) 2026",
+   "kind": "file",
+   "url": "https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-23-2026.csv",
+   "pinned": {
+    "etag": "\"e748f6744f0cc9999eae8bcfcad9786d:1797873668.262222\"",
+    "size": 133485403,
+    "last_modified": "Mon, 21 Dec 2026 17:21:08 GMT",
+    "sha256": "64aeddf6bacf658003a6ee7de71bcc340da07482b6987ed949159070c0b05101"
+   }
+  }
+ ]
+}

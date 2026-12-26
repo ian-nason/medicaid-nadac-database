@@ -1,0 +1,57 @@
+repo: Nason/medicaid-nadac-database
+file: medicaid-nadac.duckdb
+pretty_name: Medicaid NADAC - National Average Drug Acquisition Cost (2025 complete, 2026 through December 23)
+license: other
+license_name: us-public-domain
+license_link: https://www.usa.gov/publicdomain/label/1.0/
+tags: [medicaid, nadac, drug-pricing, pharmacy, ndc, acquisition-cost, cms, healthcare, public-data, duckdb]
+size_category: 1M<n<10M
+alias: db
+intro: |
+  The official NADAC (National Average Drug Acquisition Cost) weekly reference
+  files from [data.medicaid.gov](https://data.medicaid.gov), one exact-copy
+  table per source vintage:
+
+  * `nadac_2025` - the final 2025 weekly file (published 2025-12-31 edition):
+    1,608,416 observations, 33,498 NDCs, 53 weekly as-of dates covering
+    2025-01-01..2025-12-31.
+  * `nadac_2026` - the latest available 2026 weekly file (12-23-2026 edition),
+    a PARTIAL year labeled by its observed weekly as-of dates.
+
+  Observation grain: source vintage x as-of date x NDC (verified unique). Each
+  row carries the national average acquisition cost per pricing unit (EA / ML /
+  GM - never comparable across units), effective date, pharmacy type indicator,
+  OTC flag, explanation codes, brand/generic classification for rate setting
+  and corresponding-generic reference fields. Every source column is an exact
+  VARCHAR copy under its source name (blanks '' are empty source cells, never
+  zero; 11-digit NDCs keep leading zeros), plus derived typed columns:
+  `as_of_date`, `effective_date`, `nadac_per_unit` (DECIMAL(19,7), exact
+  precision), `corresponding_generic_*` (NULL when blank) and
+  `future_effective` (effective date AFTER the as-of date - 171 such rows in
+  2025, preserved and flagged; exclude them from contemporaneous examples).
+
+  Views: `nadac` (both vintages), `nadac_rate_periods` (the rate-CHANGE view,
+  one row per vintage x NDC x effective date x pricing unit x price with
+  first/last as-of date - kept separate from the repeated weekly
+  observations), `nadac_weeks` (weekly snapshot index). The `sources` table
+  pins both official files (URL, SHA-256, bytes, Last-Modified, retrieval
+  instant, catalog identity, public-domain license URL).
+
+  NADAC is a weekly national acquisition-cost BENCHMARK built from
+  retail-pharmacy invoice surveys
+  ([methodology](https://www.medicaid.gov/medicaid/nadac)). It cannot
+  establish claim-date costs, pharmacy margins or net Medicaid spending, and
+  it contains no rebates. The companion state-quarter utilization release is
+  [`Nason/medicaid-sdud-database`](https://huggingface.co/datasets/Nason/medicaid-sdud-database);
+  the two have different release calendars and denominators and are pinned
+  separately.
+quick_start_sql: |
+  -- latest observed price per unit for one NDC (excluding future-effective rows)
+  SELECT "NDC Description", "Pricing Unit", nadac_per_unit, effective_date, as_of_date
+  FROM db.nadac
+  WHERE NDC = '16714014301' AND NOT future_effective
+  ORDER BY as_of_date DESC
+  LIMIT 5;
+footer: |
+  Build pipeline, frozen plan, controls and tests:
+  https://github.com/ian-nason/medicaid-nadac-database

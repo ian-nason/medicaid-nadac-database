@@ -1,0 +1,39 @@
+{
+ "derived_from": {
+  "note": "downloaded directly from download.medicaid.gov by run-20261226b-fable medicaid lane; HTTP 200 plain client; sizes matched Content-Length exactly; 2025 file SHA-256-identical to the codex-audit-20261226 pilot"
+ },
+ "source_dir": "/mnt/c/Users/ignna/datapond-host-scratch/run-20261226b-fable/medicaid/raw",
+ "catalog": {
+  "url": "https://data.medicaid.gov/data.json",
+  "sha256": "f295d79c87d9d06d0334edab908bb49ca4a0fd4a705a0a929c76e4cebc89a73e",
+  "retrieved_utc": "2026-12-26T19:46:27Z"
+ },
+ "file_count": 2,
+ "total_bytes": 272960845,
+ "files": [
+  {
+   "file": "nadac-national-average-drug-acquisition-cost-12-31-2025.csv",
+   "url": "https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-31-2025.csv",
+   "sha256": "317c0387d2005b18ade760029bf61b3ff5a3aab74ef96e322d319432c410ed80",
+   "bytes": 139475442,
+   "retrieved_utc": "2026-12-26T19:47:08Z",
+   "etag": "\"16b8b59e6a13a9c588b841fbb8f30e30:1767107824.693961\"",
+   "last_modified": "Tue, 30 Dec 2025 15:17:04 GMT",
+   "dataset_uuid": "f38d0706-1239-442c-a3cc-40ef1b686ac0",
+   "catalog_modified": "2025-12-30T15:25:00Z",
+   "license": "https://www.usa.gov/publicdomain/label/1.0/"
+  },
+  {
+   "file": "nadac-national-average-drug-acquisition-cost-12-23-2026.csv",
+   "url": "https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-23-2026.csv",
+   "sha256": "64aeddf6bacf658003a6ee7de71bcc340da07482b6987ed949159070c0b05101",
+   "bytes": 133485403,
+   "retrieved_utc": "2026-12-26T19:47:14Z",
+   "etag": "\"e748f6744f0cc9999eae8bcfcad9786d:1797873668.262222\"",
+   "last_modified": "Mon, 21 Dec 2026 17:21:08 GMT",
+   "dataset_uuid": "fbb83258-11c7-47f5-8b18-5f8e79f7e704",
+   "catalog_modified": "2026-12-21T18:07:00Z",
+   "license": "https://www.usa.gov/publicdomain/label/1.0/"
+  }
+ ]
+}
