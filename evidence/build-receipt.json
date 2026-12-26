@@ -1,0 +1,56 @@
+{
+ "git_commit": "e085f039ad9781dd8579448acfa9925387bee187",
+ "command": "python build_database.py",
+ "environment": "python 3.12.3, duckdb 1.5.6, Linux x86_64",
+ "built_at": "2026-12-26T20:07:15Z",
+ "plan_frozen_utc": "2026-12-26T19:52:05Z",
+ "db": "medicaid-nadac.duckdb",
+ "db_bytes": 79966208,
+ "db_sha256": "219d609feb282256518d14a9a47b2e5214fc9cb46bf5fbbb0f102b2c668fdab1",
+ "tables": [
+  {
+   "table": "nadac_2025",
+   "rows": 1608416,
+   "sha256": "317c0387d2005b18ade760029bf61b3ff5a3aab74ef96e322d319432c410ed80",
+   "bytes": 139475442,
+   "grain": [
+    "As of Date",
+    "NDC"
+   ],
+   "checked_utc": "2026-12-26T20:06:46Z"
+  },
+  {
+   "table": "nadac_2026",
+   "rows": 1539703,
+   "sha256": "64aeddf6bacf658003a6ee7de71bcc340da07482b6987ed949159070c0b05101",
+   "bytes": 133485403,
+   "grain": [
+    "As of Date",
+    "NDC"
+   ],
+   "checked_utc": "2026-12-26T20:07:06Z"
+  }
+ ],
+ "views": [
+  "nadac",
+  "nadac_rate_periods",
+  "nadac_weeks"
+ ],
+ "gzip_sources": [
+  {
+   "member": "nadac-national-average-drug-acquisition-cost-12-31-2025.csv",
+   "gz": "nadac_2025.csv.gz",
+   "gz_bytes": 13914933,
+   "gz_sha256": "4d5e97c9358d038592c02b853109a1d8f0b880ab42714326cfce54d7af7e82c2",
+   "member_sha256": "317c0387d2005b18ade760029bf61b3ff5a3aab74ef96e322d319432c410ed80"
+  },
+  {
+   "member": "nadac-national-average-drug-acquisition-cost-12-23-2026.csv",
+   "gz": "nadac_2026.csv.gz",
+   "gz_bytes": 13144192,
+   "gz_sha256": "901859006e7ec77f743ab3638d4b1698bceb18b01460c43895b300aa1da46d70",
+   "member_sha256": "64aeddf6bacf658003a6ee7de71bcc340da07482b6987ed949159070c0b05101"
+  }
+ ],
+ "duckdb": "1.5.6"
+}

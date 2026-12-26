@@ -1,0 +1,191 @@
+{
+  "attach_file": "medicaid-nadac.duckdb",
+  "build": {
+    "built_at": "2026-12-26T20:07:15Z",
+    "command": "python build_database.py",
+    "db": "medicaid-nadac.duckdb",
+    "db_bytes": 79966208,
+    "db_sha256": "219d609feb282256518d14a9a47b2e5214fc9cb46bf5fbbb0f102b2c668fdab1",
+    "duckdb": "1.5.6",
+    "environment": "python 3.12.3, duckdb 1.5.6, Linux x86_64",
+    "git_commit": "e085f039ad9781dd8579448acfa9925387bee187",
+    "git_remote": null,
+    "gzip_sources": [
+      {
+        "gz": "nadac_2025.csv.gz",
+        "gz_bytes": 13914933,
+        "gz_sha256": "4d5e97c9358d038592c02b853109a1d8f0b880ab42714326cfce54d7af7e82c2",
+        "member": "nadac-national-average-drug-acquisition-cost-12-31-2025.csv",
+        "member_sha256": "317c0387d2005b18ade760029bf61b3ff5a3aab74ef96e322d319432c410ed80"
+      },
+      {
+        "gz": "nadac_2026.csv.gz",
+        "gz_bytes": 13144192,
+        "gz_sha256": "901859006e7ec77f743ab3638d4b1698bceb18b01460c43895b300aa1da46d70",
+        "member": "nadac-national-average-drug-acquisition-cost-12-23-2026.csv",
+        "member_sha256": "64aeddf6bacf658003a6ee7de71bcc340da07482b6987ed949159070c0b05101"
+      }
+    ],
+    "plan_frozen_utc": "2026-12-26T19:52:05Z",
+    "tables": [
+      {
+        "bytes": 139475442,
+        "checked_utc": "2026-12-26T20:06:46Z",
+        "grain": [
+          "As of Date",
+          "NDC"
+        ],
+        "rows": 1608416,
+        "sha256": "317c0387d2005b18ade760029bf61b3ff5a3aab74ef96e322d319432c410ed80",
+        "table": "nadac_2025"
+      },
+      {
+        "bytes": 133485403,
+        "checked_utc": "2026-12-26T20:07:06Z",
+        "grain": [
+          "As of Date",
+          "NDC"
+        ],
+        "rows": 1539703,
+        "sha256": "64aeddf6bacf658003a6ee7de71bcc340da07482b6987ed949159070c0b05101",
+        "table": "nadac_2026"
+      }
+    ],
+    "tree_state": "clean",
+    "views": [
+      "nadac",
+      "nadac_rate_periods",
+      "nadac_weeks"
+    ]
+  },
+  "coverage": {
+    "data_date_range": "2025-01-01..2026-12-23"
+  },
+  "dataset_id": "medicaid-nadac",
+  "dictionary_file": "DICTIONARY.md",
+  "files": [
+    {
+      "bytes": 79966208,
+      "name": "medicaid-nadac.duckdb",
+      "role": "database",
+      "sha256": "219d609feb282256518d14a9a47b2e5214fc9cb46bf5fbbb0f102b2c668fdab1"
+    },
+    {
+      "bytes": 9223,
+      "name": "DICTIONARY.md",
+      "role": "dictionary",
+      "sha256": "3aab186c1c0758be11a7cf6fee4d22363d3b781eb37067f78a5ff5a8223feb82"
+    }
+  ],
+  "hf_repo": "Nason/medicaid-nadac-database",
+  "manifest_version": 2,
+  "publication": {
+    "command": "/home/inason/datapond-maintenance/medicaid-nadac-database/.venv/lib/python3.12/site-packages/datapond_build/publish.py --db /home/inason/datapond-scratch/run-20261226b-fable/medicaid/build-nadac/medicaid-nadac.duckdb --dictionary DICTIONARY.md --dataset-id medicaid-nadac --source-manifest evidence/sources-manifest.json --build-receipt /home/inason/datapond-scratch/run-20261226b-fable/medicaid/build-nadac/build-receipt.json --data-date-range 2025-01-01..2026-12-23 --manifest-out evidence/release-manifest.json",
+    "environment": "python 3.12.3, duckdb 1.5.6, Linux x86_64",
+    "git_commit": "e085f039ad9781dd8579448acfa9925387bee187",
+    "published_at": "2026-12-26T20:07:21Z"
+  },
+  "reader_checks": {
+    "python": {
+      "base_tables": 3,
+      "duckdb": "1.5.6",
+      "first_table": "nadac_2025",
+      "first_table_rows": 1608416
+    },
+    "r": {
+      "base_tables": 3,
+      "duckdb": "1.5.5",
+      "first_table": "nadac_2025",
+      "first_table_rows": 1608416,
+      "rscript": "/home/inason/miniconda3/envs/datapond-r/bin/Rscript"
+    }
+  },
+  "rights": {
+    "license": "other",
+    "license_link": "https://www.usa.gov/publicdomain/label/1.0/",
+    "license_name": "us-public-domain"
+  },
+  "schema": {
+    "table_rows": {
+      "nadac_2025": 1608416,
+      "nadac_2026": 1539703,
+      "sources": 2
+    },
+    "tables": 3,
+    "technical_tables_excluded": [
+      "_columns",
+      "_metadata"
+    ],
+    "total_rows": 3148121,
+    "views": [
+      "nadac",
+      "nadac_rate_periods",
+      "nadac_weeks"
+    ]
+  },
+  "sources": {
+    "catalog": {
+      "license_label": "https://www.usa.gov/publicdomain/label/1.0/",
+      "publisher": "Centers for Medicare & Medicaid Services, data.medicaid.gov",
+      "retrieved_utc": "2026-12-26T19:46:27Z",
+      "sha256": "f295d79c87d9d06d0334edab908bb49ca4a0fd4a705a0a929c76e4cebc89a73e",
+      "url": "https://data.medicaid.gov/data.json"
+    },
+    "files": {
+      "nadac_2025": {
+        "bytes": 139475442,
+        "catalog_modified": "2025-12-30T15:25:00Z",
+        "dataset_uuid": "f38d0706-1239-442c-a3cc-40ef1b686ac0",
+        "edition": "final 2025 weekly file (as published 2025-12-31 edition)",
+        "etag": "\"16b8b59e6a13a9c588b841fbb8f30e30:1767107824.693961\"",
+        "last_modified": "Tue, 30 Dec 2025 15:17:04 GMT",
+        "license": "https://www.usa.gov/publicdomain/label/1.0/",
+        "retrieved_utc": "2026-12-26T19:47:08Z",
+        "rows": 1608416,
+        "sha256": "317c0387d2005b18ade760029bf61b3ff5a3aab74ef96e322d319432c410ed80",
+        "title": "NADAC (National Average Drug Acquisition Cost) 2025",
+        "url": "https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-31-2025.csv"
+      },
+      "nadac_2026": {
+        "bytes": 133485403,
+        "catalog_modified": "2026-12-21T18:07:00Z",
+        "dataset_uuid": "fbb83258-11c7-47f5-8b18-5f8e79f7e704",
+        "edition": "latest available 2026 weekly file (as published 12-23-2026 edition; partial year)",
+        "etag": "\"e748f6744f0cc9999eae8bcfcad9786d:1797873668.262222\"",
+        "last_modified": "Mon, 21 Dec 2026 17:21:08 GMT",
+        "license": "https://www.usa.gov/publicdomain/label/1.0/",
+        "retrieved_utc": "2026-12-26T19:47:14Z",
+        "rows": 1539703,
+        "sha256": "64aeddf6bacf658003a6ee7de71bcc340da07482b6987ed949159070c0b05101",
+        "title": "NADAC (National Average Drug Acquisition Cost) 2026",
+        "url": "https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-23-2026.csv"
+      }
+    },
+    "frozen_utc": "2026-12-26T19:52:05Z",
+    "landing": [
+      "https://data.medicaid.gov/dataset/f38d0706-1239-442c-a3cc-40ef1b686ac0",
+      "https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704"
+    ],
+    "methodology": "https://www.medicaid.gov/medicaid/nadac",
+    "national_total_faq": "https://www.medicaid.gov/faq/2020-04-09/91811",
+    "parse": "read_csv(all_varchar=true, header=true, delim=',', quote='\"', escape='\"', strict_mode=true) + force_not_null on every source column (blanks load as '')",
+    "raw_retained": "gzipped exact copies (deterministic gzip, roundtrip-verified to the pinned sha256) under sources/ in the build repo and in the HF release repo"
+  },
+  "verified": {
+    "data_revision": "debb514808b28b0b12843620381270320ecd4326",
+    "methods": {
+      "DICTIONARY.md": "git-blob-sha1",
+      "README.md": "git-blob-sha1",
+      "medicaid-nadac.duckdb": "lfs-sha256",
+      "release-manifest.json": "git-blob-sha1"
+    },
+    "revision": "b9257fb86576275bd4bc2ca54aeb89338a821162",
+    "urls": {
+      "DICTIONARY.md": "https://huggingface.co/datasets/Nason/medicaid-nadac-database/resolve/b9257fb86576275bd4bc2ca54aeb89338a821162/DICTIONARY.md",
+      "README.md": "https://huggingface.co/datasets/Nason/medicaid-nadac-database/resolve/b9257fb86576275bd4bc2ca54aeb89338a821162/README.md",
+      "medicaid-nadac.duckdb": "https://huggingface.co/datasets/Nason/medicaid-nadac-database/resolve/b9257fb86576275bd4bc2ca54aeb89338a821162/medicaid-nadac.duckdb",
+      "release-manifest.json": "https://huggingface.co/datasets/Nason/medicaid-nadac-database/resolve/b9257fb86576275bd4bc2ca54aeb89338a821162/release-manifest.json"
+    },
+    "verified_at": "2026-12-26T20:07:42Z"
+  }
+}
