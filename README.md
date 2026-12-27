@@ -30,8 +30,8 @@ uv sync
 NADAC_DB=build/medicaid-nadac.duckdb .venv/bin/pytest -q
 ```
 
-`plan.json` freezes every control the build re-asserts (the 2025 file controls
-replicate the codex-audit-20261226 pilot exactly). `examples/` holds the
+`plan.json` freezes every control the build re-asserts (row counts, keys,
+null patterns and dates for each file). `examples/` holds the
 NADAC x SDUD benchmark-coverage example shared with
 [medicaid-sdud-database](https://github.com/ian-nason/medicaid-sdud-database),
 including its frozen expected results and published exclusions.
